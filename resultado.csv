@@ -1,0 +1,21 @@
+arquivo,material_esperado,resposta,confianca,acertou,status
+vidro_01.jpg,vidro,Tempo limite do Gemini excedido,,N/A,504
+vidro_02.jpg,vidro,Limite de uso atingido,,N/A,429
+vidro_03.jpg,vidro,Não executado: limite de uso atingido,,N/A,não executado
+vidro_04.jpg,vidro,Não executado: limite de uso atingido,,N/A,não executado
+vidro_05.jpg,vidro,Não executado: limite de uso atingido,,N/A,não executado
+vidro_06.jpg,vidro,Não executado: limite de uso atingido,,N/A,não executado
+vidro_07.jpg,vidro,Não executado: limite de uso atingido,,N/A,não executado
+vidro_08.jpg,vidro,Não executado: limite de uso atingido,,N/A,não executado
+vidro_09.jpg,vidro,Não executado: limite de uso atingido,,N/A,não executado
+vidro_10.jpg,vidro,Não executado: limite de uso atingido,,N/A,não executado
+metal_01.jpg,metal,Não executado: limite de uso atingido,,N/A,não executado
+metal_02.jpg,metal,Não executado: limite de uso atingido,,N/A,não executado
+metal_03.jpg,metal,Não executado: limite de uso atingido,,N/A,não executado
+metal_04.jpg,metal,Não executado: limite de uso atingido,,N/A,não executado
+metal_05.jpg,metal,Não executado: limite de uso atingido,,N/A,não executado
+metal_06.jpg,metal,Não executado: limite de uso atingido,,N/A,não executado
+metal_07.jpg,metal,Não executado: limite de uso atingido,,N/A,não executado
+metal_08.jpg,metal,Não executado: limite de uso atingido,,N/A,não executado
+metal_09.jpg,metal,Não executado: limite de uso atingido,,N/A,não executado
+metal_10.jpg,metal,Não executado: limite de uso atingido,,N/A,não executado

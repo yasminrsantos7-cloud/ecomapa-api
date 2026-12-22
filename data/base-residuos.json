@@ -1,0 +1,165 @@
+{
+  "descricao": "Base de orientações e indicadores sobre resíduos cadastrados no EcoMapa. As regras locais podem variar; confirme a aceitação com o serviço de coleta ou ponto de entrega.",
+  "categorias": [
+    {
+      "id": "plastico",
+      "nome": "Plástico",
+      "itens": ["garrafas PET", "embalagens plásticas", "sacolas plásticas"],
+      "destino": "Coleta seletiva (lixeira vermelha) ou ecoponto que aceite plástico.",
+      "preparo": [
+        "Esvazie e faça uma limpeza rápida para remover restos de conteúdo.",
+        "Mantenha as embalagens longe dos resíduos orgânicos.",
+        "Amasse garrafas e empilhe embalagens para reduzir o volume."
+      ],
+      "indicadores": [
+        {
+          "valor": "20,6%",
+          "escopo": "Plásticos pós-consumo reciclados mecanicamente no Brasil, 2023.",
+          "fonte": "ABIPLAST / PICPlast",
+          "url": "https://www.abiplast.org.br/noticias/reciclagem-de-plasticos-no-brasil-estudo-aponta-indice-de-243-para-as-embalagens-em-2023/"
+        },
+        {
+          "valor": "24,3%",
+          "escopo": "Embalagens plásticas, 2023. Escopo diferente do indicador geral de plásticos.",
+          "fonte": "ABIPLAST / PICPlast",
+          "url": "https://www.abiplast.org.br/noticias/reciclagem-de-plasticos-no-brasil-estudo-aponta-indice-de-243-para-as-embalagens-em-2023/"
+        }
+      ]
+    },
+    {
+      "id": "papel",
+      "nome": "Papel e papelão",
+      "itens": ["jornais", "folhas", "caixas de papelão", "embalagens de papel"],
+      "destino": "Coleta seletiva (lixeira azul) ou ecoponto que aceite papel.",
+      "preparo": [
+        "Separe os papéis em boas condições e mantenha-os secos.",
+        "Não misture papel molhado, engordurado ou com restos de comida aos recicláveis.",
+        "Abra e achate as caixas de papelão para ocupar menos espaço."
+      ],
+      "indicadores": [
+        {
+          "valor": "60,4%",
+          "escopo": "Todos os tipos de papel reciclados no Brasil, 2025.",
+          "fonte": "Empapel / Ibá",
+          "url": "https://empapel.org.br/reciclagem-de-papel-no-brasil-alcanca-indice-de-604/"
+        },
+        {
+          "valor": "66,9%",
+          "escopo": "Embalagens de papel, 2025. Escopo diferente do indicador geral de papel.",
+          "fonte": "Empapel / Ibá",
+          "url": "https://empapel.org.br/reciclagem-de-papel-no-brasil-alcanca-indice-de-604/"
+        }
+      ]
+    },
+    {
+      "id": "vidro",
+      "nome": "Vidro",
+      "itens": ["garrafas", "potes", "frascos"],
+      "destino": "Coleta seletiva (lixeira verde) ou ecoponto que aceite vidro.",
+      "preparo": [
+        "Esvazie e lave garrafas e potes.",
+        "Proteja as mãos ao manusear cacos; embale-os em papelão ou coloque-os em caixa resistente identificada.",
+        "O vidro pode ser reciclado várias vezes sem perder qualidade."
+      ],
+      "nao_descartar_como_vidro_comum": [
+        "Espelhos",
+        "Vidro temperado, como Pyrex",
+        "Vidros de janela",
+        "Copos",
+        "Cerâmica",
+        "Lâmpadas"
+      ],
+      "excecoes": "Lâmpadas precisam de descarte especial. Confirme se o ponto local aceita cada tipo de vidro.",
+      "indicadores": [
+        {
+          "valor": "25,1%",
+          "escopo": "Embalagens de vidro certificadas que retornaram à indústria no Brasil, 2024. Não equivale a uma estimativa geral de destinação.",
+          "fonte": "ABRAVIDRO / Circula Vidro",
+          "url": "https://abravidro.org.br/punoticias/meta-de-reciclagem-de-vidro-em-2024-e-alcancada-no-brasil"
+        }
+      ]
+    },
+    {
+      "id": "metal",
+      "nome": "Metal",
+      "itens": ["latas de alumínio", "latas de aço", "embalagens metálicas"],
+      "destino": "Coleta seletiva (lixeira amarela) ou ecoponto que aceite metal.",
+      "preparo": [
+        "Esvazie e retire restos de alimentos e líquidos.",
+        "Amasse latas com cuidado para facilitar o armazenamento e o transporte."
+      ],
+      "observacao": "Não há uma taxa única que represente todos os metais. Indicadores de latas de alumínio não representam aço ou outros metais.",
+      "fonteIndicador": {
+        "fonte": "Abralatas, Relatório ESG 2024",
+        "url": "https://abralatas.org.br/wp-content/uploads/2024/11/RELATORIO_ESG_ABRALATAS_2024_compressed.pdf"
+      }
+    },
+    {
+      "id": "eletronico",
+      "nome": "Resíduos eletrônicos",
+      "itens": ["celulares", "computadores", "televisores", "notebooks", "cabos", "carregadores"],
+      "destino": "Ponto de recebimento de eletroeletrônicos ou sistema de logística reversa; não descarte no lixo comum.",
+      "preparo": [
+        "Faça backup e restaure as configurações de fábrica para proteger dados pessoais.",
+        "Separe acessórios, pois podem ter processos de reciclagem distintos.",
+        "Entregue em ecoponto, caixa de coleta autorizada ou ponto de recebimento."
+      ],
+      "observacao": "O descarte incorreto pode liberar substâncias que contaminam o solo e a água.",
+      "indicadores": [
+        {
+          "valor": "22,3%",
+          "escopo": "Resíduos eletrônicos formalmente coletados e reciclados no mundo, 2022; não é uma taxa específica do Brasil.",
+          "fonte": "Global E-waste Monitor 2024 (UNITAR / ITU)",
+          "url": "https://ewastemonitor.info/the-global-e-waste-monitor-2024/"
+        }
+      ]
+    },
+    {
+      "id": "medicamentos",
+      "nome": "Medicamentos",
+      "itens": ["medicamentos vencidos", "medicamentos em desuso", "embalagens de medicamentos"],
+      "destino": "Farmácia ou unidade de saúde participante de ponto de coleta.",
+      "preparo": [
+        "Mantenha os medicamentos em suas embalagens.",
+        "Não jogue medicamentos na pia, no vaso sanitário ou no lixo doméstico.",
+        "Siga as orientações do ponto de coleta para a entrega."
+      ],
+      "fonte": {
+        "nome": "Decreto Federal nº 10.388/2020",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/decreto/d10388.htm"
+      }
+    },
+    {
+      "id": "pilhas-baterias",
+      "nome": "Pilhas e baterias",
+      "itens": ["pilhas usadas", "baterias usadas"],
+      "destino": "Ponto de coleta específico em lojas, supermercados ou ecopontos.",
+      "preparo": [
+        "Guarde-as separadas do lixo comum.",
+        "Não abra, perfure, queime nem danifique pilhas e baterias.",
+        "Deposite-as no coletor indicado e siga as orientações do estabelecimento."
+      ],
+      "fonte": {
+        "nome": "Resolução CONAMA nº 401/2008",
+        "url": "https://conama.mma.gov.br/?option=com_sisconama&task=arquivo.download&id=570"
+      }
+    },
+    {
+      "id": "organico",
+      "nome": "Resíduos orgânicos",
+      "itens": ["cascas", "frutas", "verduras", "restos orgânicos"],
+      "destino": "Composteira doméstica ou comunitária, quando disponível; se não houver, siga as regras de coleta da cidade.",
+      "preparo": [
+        "Separe resíduos orgânicos dos materiais recicláveis.",
+        "Armazene-os em recipiente fechado para evitar odores e insetos.",
+        "A compostagem transforma resíduos orgânicos em adubo."
+      ]
+    }
+  ],
+  "regras_gerais": [
+    "As cores e regras de coleta podem variar conforme município e serviço local; recomende confirmar a aceitação antes de levar o material.",
+    "Não invente endereços, horários, pontos de coleta ou taxas que não estejam nesta base.",
+    "Ao informar um indicador, apresente também o escopo, o ano e a fonte; não compare indicadores de escopos diferentes como se fossem equivalentes.",
+    "Se o resíduo não estiver descrito na base ou a informação não for suficiente, diga isso claramente e peça detalhes; não invente uma orientação específica."
+  ]
+}

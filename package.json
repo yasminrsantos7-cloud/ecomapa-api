@@ -1,0 +1,26 @@
+{
+  "name": "recycle-api",
+  "description": "",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js",
+    "test:api": "node executar-teste.js"
+  },
+  "private": true,
+  "dependencies": {
+    "@google/genai": "^3.9.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.2.1",
+    "multer": "^2.5.0"
+  },
+  "main": "server.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
