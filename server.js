@@ -26,7 +26,7 @@ const upload = multer({
 const ai = new GoogleGenAI({
   apiKey: process.env.GEMINI_API_KEY,
   httpOptions: {
-    timeout: 30_000,
+    timeout: 60_000,
     retryOptions: {
       attempts: 3,
       initialDelay: 3,
@@ -407,7 +407,7 @@ Conquistas específicas por material ou recompensas não estão cadastradas.`;
 class InvalidModelResponseError extends Error {}
 
 function responderErroGemini(res, error) {
-  console.error(`Falha ao analisar imagem (HTTP ${error.status || 'desconhecido'}): ${error.message}`);
+  console.error(`Falha ao chamar Gemini (HTTP ${error.status || 'desconhecido'}): ${error.message}`);
 
   if (error.status === 503) {
     return res.status(503).json({ erro: 'Serviço ocupado, tente novamente' });
