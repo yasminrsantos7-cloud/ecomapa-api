@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "nodemon server.js",
     "start": "node server.js",
-    "test:api": "node executar-teste.js"
+    "test:api": "node executar-teste.js",
+    "build": "echo sem build"
   },
   "private": true,
   "dependencies": {
