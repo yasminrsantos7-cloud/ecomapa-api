@@ -6,6 +6,7 @@
     "dev": "nodemon server.js",
     "start": "node server.js",
     "test:api": "node executar-teste.js",
+    "test:auth": "node --test server/auth-router.test.js",
     "build": "echo sem build"
   },
   "private": true,

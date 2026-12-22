@@ -7,6 +7,7 @@ const { GoogleGenAI } = require('@google/genai');
 const baseResiduos = require('./data/base-residuos.json');
 const pontosColeta = require('./data/pontos-coleta.json');
 const { agruparPontosPorEndereco } = require('./server/pontos-coleta');
+const { createAuthRouter } = require('./server/auth-router');
 
 const app = express();
 const model = process.env.GEMINI_MODEL || 'gemini-3.6-flash';
@@ -37,16 +38,24 @@ const ai = new GoogleGenAI({
   },
 });
 
-const allowedOrigins = [
+const allowedOrigins = new Set([
   'http://localhost:4200',
+  'https://ecomapaia.vercel.app',
   process.env.FRONTEND_ORIGIN,
-].filter(Boolean);
+].filter(Boolean));
 
-app.use(cors({ origin: allowedOrigins }));
+app.use(cors({
+  origin(origin, callback) {
+    callback(null, origin && allowedOrigins.has(origin) ? origin : false);
+  },
+  credentials: true,
+}));
 
 app.get('/api/health', (_req, res) => {
   res.json({ status: 'ok' });
 });
+
+app.use('/api/auth', createAuthRouter());
 
 app.get('/api/residuos', (_req, res) => {
   res.json(baseResiduos);
@@ -659,4 +668,8 @@ app.use((error, _req, res, _next) => {
 });
 
 const port = Number(process.env.PORT) || 3000;
-app.listen(port, () => console.log(`API em http://localhost:${port}`));
+if (require.main === module) {
+  app.listen(port, () => console.log(`API em http://localhost:${port}`));
+}
+
+module.exports = app;
