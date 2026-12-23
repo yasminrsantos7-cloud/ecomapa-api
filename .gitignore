@@ -1,4 +1,7 @@
+# Segredos e variáveis de ambiente locais: nunca enviar ao GitHub.
 .env
+.env.*
+!.env.example
 node_modules/
 data/usuarios.json
 data/usuarios.json.*.tmp
